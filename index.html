@@ -1,0 +1,42 @@
+<header>
+  <h1>🎬 CineBuzz</h1>
+  <input type="text" id="searchInput" placeholder="Search movies..." />
+</header>
+
+<main>
+  <section id="suggestedSection">
+    <h2>🎯 Suggested Movies</h2>
+    <div id="suggestedContainer" class="movies-container"></div>
+  </section>
+
+  <section id="topRatedSection">
+    <h2>⭐ Top Rated</h2>
+    <div id="topRatedContainer" class="movies-container"></div>
+  </section>
+
+  <section id="latestSection">
+    <h2>🆕 Latest Releases</h2>
+    <div id="latestContainer" class="movies-container"></div>
+  </section>
+
+  <section id="searchSection" style="display:none;">
+    <h2>🔍 Search Results</h2>
+    <div id="moviesContainer" class="movies-container"></div>
+  </section>
+</main>
+
+<!-- Modal for movie details -->
+<div id="movieModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 CineBuzz | Built with OMDB API & JS</p>
+</footer>
+
+<!-- Link to CSS and JS (in same folder as index.html) -->
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
